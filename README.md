@@ -1,2 +1,2 @@
-# Simple-calculator
-My third Python programming project.
+# python-calculator
+A basic calculator application built using Python.
